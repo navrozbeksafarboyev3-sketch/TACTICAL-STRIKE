@@ -1,32 +1,30 @@
-# TACTICAL-STRIKE
+# TACTICAL-STRIKE / BlockCraft 2D
 
-A 3D tactical FPS shooter for Windows, inspired by Roblox-style visuals and realistic combat.
+This repository now includes a browser-playable **2D side-view Minecraft-inspired sandbox prototype** built with HTML5 Canvas, CSS and vanilla JavaScript.
 
-## Current prototype
-- Godot 4 project structure
-- Basic first-person movement, mouse look, jump, hitscan firing and reload
-- Simple training target that can take damage
-- Starter weapon configuration data for eight planned weapons
-- Original arena placeholder
+## Play the 2D game
+Open [index.html](index.html) in a modern browser. It runs without Godot, external libraries or a server. To publish it, enable GitHub Pages for the repository and use the root folder of the selected branch.
+
+## BlockCraft 2D features
+- Side-view pixel-style world with procedurally generated terrain
+- Grass, dirt, stone, wood, leaves and sand blocks
+- Player movement, jumping and collision
+- Mine and place blocks, inventory and hotbar
+- Browser local-storage save
+- Responsive layout and basic touch controls
 
 ## Controls
-- WASD: move
-- Mouse: look
-- Left mouse button: fire
-- R: reload
-- Space: jump
-- Esc: release mouse
+- A / D or Left / Right: move
+- Space / W / Up: jump
+- Left mouse button: mine
+- Right mouse button: place selected block
+- 1–6: choose hotbar block
+- Save button: save the current world
 
-## Planned features
-- 7 original maps
-- 8 distinct weapons with models, balancing, sounds and reload animations
-- 5v5 team matches and smarter bots
-- Offline and online multiplayer
-- Match HUD, score, rounds, timer, shop and settings
-- Windows export (.exe)
+More detailed notes: [README-2D-MINECRAFT.md](README-2D-MINECRAFT.md).
 
-## Important status
-This repository currently contains an early starter prototype, not a finished game. The maps, weapon models and animations, full bot AI, production multiplayer, audio, menus and Windows build still need implementation and testing.
+## Original Godot prototype
+The original TACTICAL-STRIKE Godot 4 starter files remain in the repository under `project.godot`, `scenes/` and `scripts/`. The new browser game is independent and does not require Godot.
 
-## Run
-Open this folder in Godot 4 and run the project (F6/F5).
+## Status
+This is a small playable prototype, not a complete Minecraft clone. Crafting, enemies, caves, audio, mobile-friendly block placement gestures and multiplayer are future improvements.
